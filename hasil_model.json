@@ -1,0 +1,109 @@
+{
+  "selected_model": "Random Forest Tuned",
+  "best_params": {
+    "model__max_depth": 3,
+    "model__max_features": "sqrt",
+    "model__min_samples_leaf": 1,
+    "model__min_samples_split": 5,
+    "model__n_estimators": 100
+  },
+  "target_distribution": {
+    "Ya": 64,
+    "Tidak": 54
+  },
+  "rows": 118,
+  "columns": 17,
+  "missing_values": {
+    "Jenis_Kelamin": 0,
+    "Pekerjaan": 0,
+    "Sering": 0,
+    "Lupa_Waktu": 0,
+    "Waktu_Sekali_Pakai": 0,
+    "Waktu_Harian": 0,
+    "Mengganggu_Produktivitas": 0,
+    "Membuang_Waktu": 0,
+    "Tidak_Bisa_Kontrol_Diri": 0,
+    "Tidak_Sadar_Waktu": 0,
+    "Fomo": 0,
+    "Tanpa_Tujuan": 0,
+    "Terpikirkan": 0,
+    "Usaha_Melepaskan_Diri": 0,
+    "Kesulitan_Melepaskan_Diri": 1,
+    "Butuh_Aplikasi": 0,
+    "Pernah_Memakai_Aplikasi_Pengaturan_Waktu": 0
+  },
+  "metrics": [
+    {
+      "Model": "Logistic Regression",
+      "CV Accuracy Mean": 0.6578947368421053,
+      "CV F1 Macro Mean": 0.6480383780306381,
+      "Test Accuracy": 0.625,
+      "Test Precision Macro": 0.6214285714285714,
+      "Test Recall Macro": 0.6188811188811189,
+      "Test F1 Macro": 0.6190476190476191
+    },
+    {
+      "Model": "Decision Tree",
+      "CV Accuracy Mean": 0.5953216374269006,
+      "CV F1 Macro Mean": 0.5922689075630252,
+      "Test Accuracy": 0.5,
+      "Test Precision Macro": 0.4789915966386554,
+      "Test Recall Macro": 0.4825174825174825,
+      "Test F1 Macro": 0.4666666666666667
+    },
+    {
+      "Model": "Random Forest",
+      "CV Accuracy Mean": 0.7122807017543858,
+      "CV F1 Macro Mean": 0.7061396574440054,
+      "Test Accuracy": 0.625,
+      "Test Precision Macro": 0.6214285714285714,
+      "Test Recall Macro": 0.6188811188811189,
+      "Test F1 Macro": 0.6190476190476191
+    },
+    {
+      "Model": "Random Forest Tuned",
+      "CV F1 Macro Mean (best)": 0.7280241480823659,
+      "Test Accuracy": 0.7083333333333334,
+      "Test Precision Macro": 0.71875,
+      "Test Recall Macro": 0.6958041958041958,
+      "Test F1 Macro": 0.6950998185117967
+    }
+  ],
+  "classification_report": {
+    "Tidak": {
+      "precision": 0.75,
+      "recall": 0.5454545454545454,
+      "f1-score": 0.631578947368421,
+      "support": 11.0
+    },
+    "Ya": {
+      "precision": 0.6875,
+      "recall": 0.8461538461538461,
+      "f1-score": 0.7586206896551724,
+      "support": 13.0
+    },
+    "accuracy": 0.7083333333333334,
+    "macro avg": {
+      "precision": 0.71875,
+      "recall": 0.6958041958041958,
+      "f1-score": 0.6950998185117967,
+      "support": 24.0
+    },
+    "weighted avg": {
+      "precision": 0.7161458333333334,
+      "recall": 0.7083333333333334,
+      "f1-score": 0.7003932244404113,
+      "support": 24.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      6,
+      5
+    ],
+    [
+      2,
+      11
+    ]
+  ]
+}
